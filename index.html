@@ -1,13 +1,164 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=p, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mirshod — Full-Stack AI Engineer</title>
+  <meta name="description" content="Mirshod builds full-stack web applications and is focused on AI products you can see inside: real models, live agents, visible reasoning.">
+  <meta property="og:title" content="Mirshod — Full-Stack AI Engineer">
+  <meta property="og:description" content="Full-stack web apps and AI products you can see inside.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi consequatur aperiam totam quibusdam eum corrupti. Suscipit laboriosam natus mollitia
-        laudantium doloremque, eligendi molestias minus odio accusamus placeat ipsam! Blanditiis, est.</p> 
-    <p>Lorem iosum cnedes</p><br>
-    
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">✦ Mirshod</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#building">Now building</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="container hero-content">
+        <p class="eyebrow">Full-Stack AI Engineer</p>
+        <h1>I build web apps where you can <span class="gradient-text">see the AI think.</span></h1>
+        <p class="lead">
+          From clean APIs and tested backends to interactive frontends — and now, AI products that
+          show their work: real models, live agents, every step visible.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">See my work</a>
+          <a class="btn btn-ghost" href="https://github.com/Mirshodhumber" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-label">Selected work</p>
+        <h2>Projects</h2>
+
+        <div class="projects">
+          <article class="project">
+            <a class="project-image" href="https://github.com/Mirshodhumber/docvault" target="_blank" rel="noopener">
+              <img src="assets/img/docvault.png" alt="DocVault dashboard showing documents with status badges" loading="lazy" width="1600" height="760">
+            </a>
+            <div class="project-body">
+              <h3>🔐 DocVault</h3>
+              <p>
+                Document intake service with SHA-256 checksums, a status workflow and a full audit trail —
+                written on plain Node.js with zero dependencies, so routing, body parsing and safe file
+                writes are all hand-built.
+              </p>
+              <ul class="tags">
+                <li>Node.js</li><li>REST API</li><li>No framework</li><li>12 API tests</li><li>CI</li>
+              </ul>
+              <a class="link" href="https://github.com/Mirshodhumber/docvault" target="_blank" rel="noopener">View code →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-image" href="https://github.com/Mirshodhumber/northstar" target="_blank" rel="noopener">
+              <img src="assets/img/northstar.png" alt="NorthStar dashboard with client totals by risk level" loading="lazy" width="1400" height="820">
+            </a>
+            <div class="project-body">
+              <h3>✦ NorthStar</h3>
+              <p>
+                Client portal with server-rendered pages, search and risk filters, and a matching JSON API.
+                Shared layouts and partials, accessible markup, and tests for every page and endpoint.
+              </p>
+              <ul class="tags">
+                <li>Express</li><li>EJS</li><li>Bootstrap</li><li>JSON API</li><li>CI</li>
+              </ul>
+              <a class="link" href="https://github.com/Mirshodhumber/northstar" target="_blank" rel="noopener">View code →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="building">
+      <div class="container building">
+        <div>
+          <p class="section-label">In progress</p>
+          <h2>Glassbox</h2>
+          <p class="lead-sm">
+            An interactive, 3D walk-through of machine learning. Click through each step — data,
+            training, evaluation, prediction — and watch it happen on real data. Ask the built-in AI
+            assistant a question and see every step behind the answer light up live.
+          </p>
+          <ul class="tags">
+            <li>Next.js</li><li>TypeScript</li><li>React Three Fiber</li><li>Python</li><li>FastAPI</li><li>PyTorch</li><li>Claude API</li>
+          </ul>
+        </div>
+        <div class="trace" aria-label="Example of a live trace">
+          <div class="trace-title">behind the scenes</div>
+          <ol>
+            <li><span class="dot done"></span>retrieve_docs <span class="ms">38 ms</span></li>
+            <li><span class="dot done"></span>llm_call <span class="ms">910 ms</span></li>
+            <li><span class="dot done"></span>explain_prediction <span class="ms">120 ms</span></li>
+            <li><span class="dot live"></span>llm_call <span class="ms">streaming…</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="section-label">Toolbox</p>
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>EJS</li><li>Accessibility</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Java</li><li>SQL</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Practices</h3>
+            <ul class="tags"><li>Git &amp; GitHub</li><li>Automated testing</li><li>CI with GitHub Actions</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Building with now</h3>
+            <ul class="tags"><li>TypeScript</li><li>React / Next.js</li><li>Python</li><li>FastAPI</li><li>PyTorch</li><li>Claude API</li><li>Docker</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container contact">
+        <h2>Let's build something.</h2>
+        <p class="lead-sm">I'm looking for Full-Stack AI Engineer roles. The fastest way to reach me is through GitHub.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/Mirshodhumber" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year">2026</span> Mirshod · Built by hand with HTML, CSS and JavaScript</div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
 </body>
 </html>
