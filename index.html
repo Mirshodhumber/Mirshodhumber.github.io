@@ -24,7 +24,7 @@
       <nav aria-label="Main">
         <ul>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#building">Now building</a></li>
+          <li><a href="#building">Glassbox</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -97,12 +97,16 @@
     <section class="section section-alt" id="building">
       <div class="container building">
         <div>
-          <p class="section-label">In progress</p>
+          <p class="section-label">Live now</p>
           <h2>Glassbox</h2>
           <p class="lead-sm">
-            An interactive, 3D walk-through of machine learning. Click through each step — data,
-            training, evaluation, prediction — and watch it happen on real data. Then type the start of a
-            story and follow each new word through every calculation of a small language model.
+            A tiny cousin of ChatGPT that you can see inside. Guess the missing word in a sentence, then
+            the cover comes off and ten short steps show how a small language model makes the same guess,
+            running in your own browser.
+          </p>
+          <p class="lead-sm">
+            Two more machines read handwriting and estimate house prices. Engineers can watch a model
+            train live and open every step.
           </p>
           <ul class="tags">
             <li>Next.js</li><li>TypeScript</li><li>React Three Fiber</li><li>Python</li><li>FastAPI</li><li>NumPy</li>
@@ -112,15 +116,9 @@
             <a class="btn btn-ghost" href="https://github.com/Mirshodhumber/glassbox" target="_blank" rel="noopener">View code</a>
           </div>
         </div>
-        <div class="trace" aria-label="Steps from a real Glassbox training run">
-          <div class="trace-title">a real training run</div>
-          <ol>
-            <li><span class="dot done"></span>load_data <span class="ms">&lt;1 ms</span></li>
-            <li><span class="dot done"></span>clean <span class="ms">199 ms</span></li>
-            <li><span class="dot done"></span>scale_features <span class="ms">74 ms</span></li>
-            <li><span class="dot done"></span>train <span class="ms">965 ms</span></li>
-          </ol>
-        </div>
+        <a class="project-image" href="https://glassbox-ml.vercel.app" target="_blank" rel="noopener">
+          <img src="assets/img/glassbox.jpg" alt="Glassbox, step 5 of 10: the machine looks back at each word of a sentence, then ranks its guesses for the next word, with hug first at 54%" loading="lazy" width="1264" height="790">
+        </a>
       </div>
     </section>
 
