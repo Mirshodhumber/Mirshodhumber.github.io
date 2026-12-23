@@ -101,20 +101,24 @@
           <h2>Glassbox</h2>
           <p class="lead-sm">
             An interactive, 3D walk-through of machine learning. Click through each step — data,
-            training, evaluation, prediction — and watch it happen on real data. Ask the built-in AI
-            assistant a question and see every step behind the answer light up live.
+            training, evaluation, prediction — and watch it happen on real data. Then type the start of a
+            story and follow each new word through every calculation of a small language model.
           </p>
           <ul class="tags">
-            <li>Next.js</li><li>TypeScript</li><li>React Three Fiber</li><li>Python</li><li>FastAPI</li><li>PyTorch</li><li>Claude API</li>
+            <li>Next.js</li><li>TypeScript</li><li>React Three Fiber</li><li>Python</li><li>FastAPI</li><li>NumPy</li>
           </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://glassbox-ml.vercel.app" target="_blank" rel="noopener">Open the live demo ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/Mirshodhumber/glassbox" target="_blank" rel="noopener">View code</a>
+          </div>
         </div>
-        <div class="trace" aria-label="Example of a live trace">
-          <div class="trace-title">behind the scenes</div>
+        <div class="trace" aria-label="Steps from a real Glassbox training run">
+          <div class="trace-title">a real training run</div>
           <ol>
-            <li><span class="dot done"></span>retrieve_docs <span class="ms">38 ms</span></li>
-            <li><span class="dot done"></span>llm_call <span class="ms">910 ms</span></li>
-            <li><span class="dot done"></span>explain_prediction <span class="ms">120 ms</span></li>
-            <li><span class="dot live"></span>llm_call <span class="ms">streaming…</span></li>
+            <li><span class="dot done"></span>load_data <span class="ms">&lt;1 ms</span></li>
+            <li><span class="dot done"></span>clean <span class="ms">199 ms</span></li>
+            <li><span class="dot done"></span>scale_features <span class="ms">74 ms</span></li>
+            <li><span class="dot done"></span>train <span class="ms">965 ms</span></li>
           </ol>
         </div>
       </div>
